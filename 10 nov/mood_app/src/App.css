@@ -1,0 +1,7 @@
+#root,
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* Center left-right */
+  align-items: center;     /* Center top-bottom */
+}

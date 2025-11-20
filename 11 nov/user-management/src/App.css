@@ -1,0 +1,59 @@
+body {
+  background: #1d1d1d;
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+.search {
+  padding: 10px 15px;
+  width: 60%;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 20px;
+}
+
+.user-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card {
+  background: #2c2c2c;
+  padding: 20px;
+  width: 220px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: #383838;
+}
+
+.details {
+  margin-top: 30px;
+  text-align: left;
+  background: #222;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.post-card {
+  background: #333;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.loading {
+  color: #ffaa00;
+  font-size: 18px;
+}

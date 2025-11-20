@@ -1,0 +1,33 @@
+.weather-container {
+  text-align: center;
+  padding: 40px;
+  background: #1e1e1e;
+  color: white;
+  min-height: 100vh;
+  font-family: Arial;
+}
+
+.weather-box {
+  background: #2b2b2b;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+  display: inline-block;
+  width: 260px;
+}
+
+.loading {
+  color: #ffcc00;
+  font-size: 20px;
+}
+
+.refresh {
+  margin-top: 20px;
+  background: #4caf50;
+  padding: 10px 25px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+}
