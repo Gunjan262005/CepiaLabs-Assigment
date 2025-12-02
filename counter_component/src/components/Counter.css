@@ -1,0 +1,37 @@
+.counter-box {
+  background: white;
+  color: black;
+  padding: 25px 40px;
+  border-radius: 12px;
+  display: inline-block;
+  box-shadow: 0 0 12px rgba(0,0,0,0.4);
+}
+h2 {
+  margin-bottom: 15px;
+}
+.btn-group {
+  margin-top: 10px;
+}
+.btn {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.plus {
+  background: #007bff;
+  color: white;
+}
+.minus {
+  background: #0069d9;
+  color: white;
+}
+.reset {
+  background: #dc3545;
+  color: white;
+}
+.btn:hover {
+  opacity: 0.9;
+}

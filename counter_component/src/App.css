@@ -1,0 +1,17 @@
+body, #root {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+  background-color: #222;
+  font-family: Arial, sans-serif;
+}
+.app-container {
+  text-align: center;
+  color: white;
+}
+h1 {
+  margin-bottom: 20px;
+}
